@@ -18,7 +18,7 @@ We use Tic-Tac-Toe: small enough to be solved exactly, so that we can check, pos
 | 2. Judging a move by playing at random | Are random games enough to choose a move? | write the simulations and flat Monte-Carlo; find the positions where it is wrong even with infinitely many simulations |
 | 3. Growing a tree: UCT | How can the opponent become clever inside the simulations? | write the four steps of MCTS with UCB; look inside the tree |
 | 4. How strong, how fast? | How to measure and tune MCTS? | compare at equal budget; tune the exploration constant; play against random and perfect players |
-| 5. Other games | Adapotation to other games | *just apply to other games, and **play !*** |
+| 5. Other games | Adaptation to other games | *just apply to other games, and **play !*** |
 
 ## How to work
 
